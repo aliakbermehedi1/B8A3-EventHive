@@ -135,7 +135,7 @@ Report events with more than two confirmed bookings, showing confirmed booking c
 ---
 
 ## Viva Video
-[EventHive Viva Video](PASTE_YOUR_PUBLIC_VIVA_VIDEO_LINK_HERE)
+[EventHive Viva Video (Google Drive)](https://drive.google.com/drive/folders/1hoxjRLXwAIipkTXvZL1Uge6VvKEoJS0K?usp=sharing)
 
 ---
 
